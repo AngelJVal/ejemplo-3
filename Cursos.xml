@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="Cursos.xsl"?>
+    <cursos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="Cursos.xsd">
+		   
+       <curso>
+        <nombre>Lenguajes Interfaz</nombre>
+        <grupo>A</grupo>
+        <Salon>25</Salon>
+        <capacidad>30</capacidad>
+        </curso>
+
+        <curso>
+        <nombre>Programacion web</nombre>
+        <grupo>B</grupo>
+        <Salon>27</Salon>
+        <capacidad>30</capacidad>
+</curso>
+        <curso>
+        <nombre>Base de datos</nombre>
+        <grupo>C</grupo>
+        <Salon>29</Salon>
+        <capacidad>30</capacidad>
+            </curso>
+            <curso>
+        <nombre>Redes</nombre>
+        <grupo>D</grupo>
+        <Salon>20</Salon>
+        <capacidad>30</capacidad>
+            </curso>
+
+            <curso>
+        <nombre>Sistemas operativos</nombre>
+        <grupo>E</grupo>
+        <Salon>22</Salon>
+        <capacidad>30</capacidad>
+        </curso>
+
+        <curso>
+
+        <nombre>Calculo integral</nombre>
+        <grupo>F</grupo>
+        <Salon>12</Salon>
+        <capacidad>30</capacidad>
+
+        </curso>
+
+        <curso>
+
+        <nombre>Calculo diferencial</nombre>
+        <grupo>G</grupo>
+        <Salon>10</Salon>
+        <capacidad>30</capacidad>
+        </curso>
+		
+		</cursos>
